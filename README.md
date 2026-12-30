@@ -14,8 +14,8 @@
 UIKit is what an iOS app is made of: its start, its screens, its buttons and lists, and its touches and
 gestures. With it an iOS app is to run as a window of the computer, without a picture of a phone around it.
 
-[GalapagOS](https://github.com/OpenGalapagOS/GalapagOS) is where the parts are put together and the
-version of each is pinned.
+The parts are put together, and the version of each is pinned, in a repository of GalapagOS that is not
+public yet.
 
 ## Status
 
